@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <header>
+        <div class="logo" id="logo"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="title"><b>MONO EQ</b><span id="sub"></span></div>
+        <button class="lang" id="lang"></button>
+        <button class="power on" id="power" title="Вкл / выкл">
+          <svg viewBox="0 0 24 24"><path d="M12 3v9M6.4 6.8a8 8 0 1 0 11.2 0" /></svg><u></u>
+        </button>
+      </header>
+
+      <section class="seg" id="mode">
+        <span class="ind"></span>
+        <button data-m="all" data-i="all"></button>
+        <button data-m="tabs" data-i="sel"></button>
+      </section>
+
+      <section class="tabs-wrap" id="tabsWrap"><div class="tabs-inner" id="tabList"></div></section>
+
+      <section class="viz">
+        <canvas id="cv"></canvas>
+        <div class="idle" id="idle" data-i="idle"></div>
+      </section>
+
+      <section class="presets" id="presets"></section>
+
+      <section class="bands" id="bands"></section>
+
+      <button class="more" id="moreBtn">
+        <span data-i="more"></span><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></svg>
+      </button>
+      <section class="adv" id="adv">
+        <div class="adv-inner">
+          <div class="row">
+            <label><span data-i="band"></span> <b id="bn">1</b></label>
+            <div class="seg mini" id="typeSeg">
+              <span class="ind"></span> <button data-t="lowshelf">Low</button
+              ><button data-t="peaking">Peak</button><button data-t="highshelf">High</button>
+            </div>
+          </div>
+          <div class="row">
+            <label data-i="freq"></label
+            ><input type="range" id="freq" min="0" max="1000" step="1" /><output
+              id="freqO"
+            ></output>
+          </div>
+          <div class="row">
+            <label data-i="q"></label
+            ><input type="range" id="q" min="0.1" max="10" step="0.05" /><output id="qO"></output>
+          </div>
+          <div class="row">
+            <label data-i="pre"></label
+            ><input type="range" id="pre" min="-12" max="12" step="0.5" /><output
+              id="preO"
+            ></output>
+          </div>
+          <div class="row">
+            <label data-i="lim"></label><button class="sw on" id="lim"><i></i></button>
+          </div>
+          <div class="row btns">
+            <button class="btn" id="save" data-i="save"></button
+            ><button class="btn ghost" id="reset" data-i="reset"></button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

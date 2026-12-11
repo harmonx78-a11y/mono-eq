@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Mono EQ — эквалайзер вкладок",
+  "version": "1.0.0",
+  "description": "Чёрно-белый эквалайзер для вкладок: пресеты, гибкая настройка, анимации.",
+  "minimum_chrome_version": "116",
+  "permissions": ["tabCapture", "offscreen", "storage", "tabs", "activeTab"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Mono EQ" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
