@@ -5,6 +5,7 @@ A black-and-white 10-band equalizer for your browser tabs. Shape the sound of an
 Works in Chrome, Edge, and other Chromium browsers (Manifest V3).
 
 ## Why Mono EQ
+<img width="433" height="596" alt="image" src="https://github.com/user-attachments/assets/517fdb66-88c5-4597-b9dc-4852a90c5491" />
 
 - **Works on any site.** Audio is captured at the tab level, so YouTube, Spotify Web, SoundCloud, Twitch, streaming services, and games are all supported. No per-site setup.
 - **Your choice of scope.** Equalize every tab, or pick only the tabs you want.
@@ -25,6 +26,7 @@ Works in Chrome, Edge, and other Chromium browsers (Manifest V3).
 - Double-click a slider to reset that band
 
 ### Fine tuning
+<img width="431" height="594" alt="image" src="https://github.com/user-attachments/assets/4de23aaf-9189-4766-a0a0-7af14d1eb45a" />
 
 - Per-band frequency (20 Hz – 20 kHz)
 - Per-band Q factor (0.1 – 10)
@@ -39,6 +41,7 @@ Built-in: Flat, Bass Boost, Bass Cut, Treble Boost, Vocal, Rock, Pop, Jazz, Clas
 You can also save your own presets and delete them later.
 
 ### Tab selection
+<img width="439" height="602" alt="image" src="https://github.com/user-attachments/assets/a906b107-aa24-4225-a6b0-92945b9cdbfe" />
 
 - **All tabs** – every tab the extension has access to
 - **Selected** – a list of open tabs with switches; tabs that are playing sound are marked with an animated indicator
